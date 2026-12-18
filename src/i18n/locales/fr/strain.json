@@ -1,0 +1,333 @@
+{
+  "training": {
+    "readiness": "Training Readiness",
+    "status": "Training Status",
+    "effect": "Training Effect",
+    "ofHundred": "sur 100",
+    "ofFive": "sur 5"
+  },
+  "trainingInfo": {
+    "readinessP1": "À quel point tu es prêt pour un entraînement intense aujourd’hui, de 1 à 100. Le sommeil de la nuit et ton temps de récupération comptent le plus, puis la HRV, la charge récente, et ton sommeil et ton stress des derniers jours.",
+    "readinessP2": "Le temps de récupération est le délai avant d’être prêt pour une autre séance intense. Chaque entraînement l’allonge, et un bon sommeil le fait baisser plus vite.",
+    "statusP1": "Ce que ton entraînement récent fait à ta forme, d’après ta charge récente par rapport à l’habituelle, la tendance de ta VO2 max et ton HRV Status.",
+    "statusP2": "Il faut environ 3 semaines de données, et une VO2 max ou un HRV Status.",
+    "effectP1": "À quel point cet entraînement améliore ta forme aérobie, de 0 à 5. La même séance compte moins si tu es plus en forme et plus entraîné.",
+    "effectP2": "Pulse l’estime à partir de ta fréquence cardiaque et de ta VO2 max. Sans allure ni puissance, il ne montre que l’effet aérobie.",
+    "readinessBands": "95-100 Optimal, 75-94 Élevé, 50-74 Modéré, 25-49 Faible, 1-24 Très faible.",
+    "statusBands": "Productif: la forme progresse. Maintien: elle se maintient. Récupération: une période plus légère. Pic de forme: la forme monte quand la charge baisse. Improductif: la forme baisse à charge stable. Surcharge: charge trop élevée. Sous tension: HRV basse sous charge. Désentraînement: bien en dessous de ta charge habituelle.",
+    "effectBands": "0-0,9 Aucun bénéfice, 1-1,9 Mineur, 2-2,9 Maintien, 3-3,9 Progression, 4-4,9 Forte progression, 5 Surcharge."
+  },
+  "hours": {
+    "whole": "{{h}} h",
+    "wholeMin": "{{h}} h {{min}} min"
+  },
+  "readiness": {
+    "calibrating": "Training Readiness a besoin d’une nuit notée et d’environ 3 semaines de données d’entraînement.",
+    "atWake": "Au réveil {{score}}",
+    "spoken": "Training Readiness {{score}} sur 100, {{band}}",
+    "recoveryTime": "Temps de récupération",
+    "recovered": "Récupéré",
+    "readyAround": "Prêt pour un entraînement intense vers {{time}}",
+    "readyAroundDays_one": "Prêt pour un entraînement intense vers {{time}} dans {{count}} jour",
+    "readyAroundDays_many": "Prêt pour un entraînement intense vers {{time}} dans {{count}} de jours",
+    "readyAroundDays_other": "Prêt pour un entraînement intense vers {{time}} dans {{count}} jours",
+    "spokenRecoveryTime": "Temps de récupération {{time}}",
+    "spokenRecovered": "Temps de récupération : entièrement récupéré",
+    "spokenFactor": "{{label}} : {{value}} sur 100"
+  },
+  "status": {
+    "calibrating": "Training Status a besoin d’environ 3 semaines de données d’entraînement.",
+    "noData": "Training Status a besoin d’un VO2 max de Fitbit ou d’un HRV Status.",
+    "loadRatio": "Charge récente vs habituelle",
+    "spokenLoad": "Charge récente vs habituelle {{value}}",
+    "vo2Trend": "Tendance du VO2 max",
+    "aMonth": "par mois",
+    "spokenVo2": "Tendance du VO2 max {{value}} par mois",
+    "hrv": "HRV Status",
+    "spokenHrv": "HRV Status {{value}}"
+  },
+  "effect": {
+    "spoken": "Aerobic Training Effect {{value}} sur 5, {{label}}",
+    "mainBenefit": "Bénéfice principal",
+    "spokenBenefit": "Bénéfice principal {{benefit}}. {{line}}",
+    "addsRecovery": "Ajoute du temps de récupération",
+    "spokenAdds": "Ajoute {{time}} de temps de récupération"
+  },
+  "readinessBand": {
+    "prime": "Optimal",
+    "high": "Élevé",
+    "moderate": "Modéré",
+    "low": "Faible",
+    "poor": "Très faible"
+  },
+  "readinessFactor": {
+    "sleep": "Sommeil de la nuit dernière",
+    "recoveryTime": "Temps de récupération",
+    "hrv": "HRV Status",
+    "load": "Charge récente vs habituelle",
+    "sleepHistory": "Sommeil, 3 dernières nuits",
+    "stressHistory": "Stress, 3 derniers jours"
+  },
+  "readinessLimit": {
+    "sleep": "Le sommeil de la nuit dernière le freine.",
+    "recoveryTime": "Ton corps récupère encore de ton entraînement récent.",
+    "hrv": "Ton HRV est hors de ta plage habituelle.",
+    "load": "Ta charge récente est élevée pour toi.",
+    "sleepHistory": "Ton sommeil de ces dernières nuits le freine.",
+    "stressHistory": "Le stress de ces derniers jours le freine."
+  },
+  "readinessLongDay": "Une très longue journée d’éveil avant la nuit dernière le freine.",
+  "readinessAllGood": "Tout ce qui l’alimente est en bonne forme.",
+  "statusWord": {
+    "productive": "Productif",
+    "maintaining": "Maintien",
+    "recovery": "Récupération",
+    "peaking": "Pic de forme",
+    "unproductive": "Improductif",
+    "overreaching": "Surcharge",
+    "strained": "Sous tension",
+    "detraining": "Désentraînement"
+  },
+  "statusLine": {
+    "productive": "Ton entraînement développe ta forme.",
+    "maintaining": "Ton entraînement maintient ta forme ; plus de charge la ferait progresser.",
+    "recovery": "Une période plus légère laisse ton corps récupérer, prêt pour un travail plus dur.",
+    "peaking": "La forme monte pendant que la charge diminue : bon moment pour une course ou un test.",
+    "unproductive": "La charge est stable mais la forme baisse. Vérifie ton sommeil, ton stress et ta récupération.",
+    "overreaching": "La charge est très élevée et commence à te coûter. Lève le pied.",
+    "strained": "Ton HRV est bas sous cette charge : ton corps peine à récupérer.",
+    "detraining": "L’entraînement est bien en dessous de d’habitude, donc la forme va baisser doucement."
+  },
+  "teWord": {
+    "noBenefit": "Aucun bénéfice",
+    "minor": "Mineur",
+    "maintaining": "Maintien",
+    "improving": "Progression",
+    "highlyImproving": "Forte progression",
+    "overreaching": "Surcharge"
+  },
+  "benefitWord": {
+    "recovery": "Récupération",
+    "base": "Base",
+    "tempo": "Tempo",
+    "threshold": "Seuil",
+    "vo2max": "VO2 max"
+  },
+  "benefitLine": {
+    "recovery": "Un effort léger qui t’aide à récupérer.",
+    "base": "Un effort aérobie régulier qui construit ta base.",
+    "tempo": "Un effort aérobie plus dur qui améliore ton endurance.",
+    "threshold": "Un effort dur et soutenu qui relève l’allure que tu peux tenir.",
+    "vo2max": "Des efforts intenses qui relèvent ton plafond aérobie."
+  },
+  "hrvWord": {
+    "balanced": "Équilibré",
+    "unbalanced": "Déséquilibré",
+    "low": "Bas"
+  },
+  "hrvLine": {
+    "balanced": "Ta moyenne sur 7 jours est dans ta plage habituelle.",
+    "low": "Ta moyenne sur 7 jours est bien en dessous de ta plage habituelle : souvent un signe de tension, de maladie ou de mauvais sommeil.",
+    "high": "Ta moyenne sur 7 jours est au-dessus de ta plage habituelle.",
+    "belowRange": "Ta moyenne sur 7 jours est un peu en dessous de ta plage habituelle."
+  },
+  "costKind": {
+    "run_one": "{{count}} course",
+    "run_many": "{{count}} de courses",
+    "run_other": "{{count}} courses",
+    "ride_one": "{{count}} sortie vélo",
+    "ride_many": "{{count}} de sorties vélo",
+    "ride_other": "{{count}} sorties vélo",
+    "walk_one": "{{count}} marche",
+    "walk_many": "{{count}} de marches",
+    "walk_other": "{{count}} marches",
+    "strength_one": "{{count}} séance de renforcement",
+    "strength_many": "{{count}} de séances de renforcement",
+    "strength_other": "{{count}} séances de renforcement",
+    "workout_one": "{{count}} séance",
+    "workout_many": "{{count}} de séances",
+    "workout_other": "{{count}} séances"
+  },
+  "costGerund": {
+    "run": "la course",
+    "ride": "le vélo",
+    "walk": "la marche",
+    "strength": "le renforcement",
+    "workout": "une séance"
+  },
+  "costAgainst": {
+    "rest": "tes jours de repos",
+    "all": "ta moyenne"
+  },
+  "bounce": {
+    "notEnough": "Pas encore assez de données",
+    "barely": "Change à peine la Recovery du lendemain matin",
+    "higher": "Recovery plus haute le lendemain matin",
+    "notBack": "Pas de retour à la base en une semaine",
+    "back_one": "Retour à la base dès le lendemain matin",
+    "back_many": "Retour à la base en environ {{count}} de jours",
+    "back_other": "Retour à la base en environ {{count}} jours"
+  },
+  "costCaption": {
+    "notEnough": "Pas encore assez de données : {{have}} sur {{needed}}",
+    "based": "{{bounce}} · {{sessions}}",
+    "early": "{{bounce}} · {{sessions}}, estimation préliminaire"
+  },
+  "costSentence": {
+    "needs": "Pulse a besoin de {{needed}} avec une Recovery le lendemain matin pour mesurer ce qu’elles te coûtent ; il en a {{have}} pour l’instant.",
+    "same": "Après {{activity}}, ta Recovery du lendemain matin est à peu près la même que {{against}}.",
+    "above": "Après {{activity}}, ta Recovery du lendemain matin est en moyenne {{pts}} % au-dessus de {{against}}.",
+    "belowOpen": "Après {{activity}}, ta Recovery du lendemain matin est en moyenne {{pts}} % en dessous de {{against}} et reste plus basse une semaine après.",
+    "belowDays_one": "Après {{activity}}, ta Recovery du lendemain matin est en moyenne {{pts}} % en dessous de {{against}}, assez proche pour compter comme récupérée.",
+    "belowDays_many": "Après {{activity}}, ta Recovery du lendemain matin est en moyenne {{pts}} % en dessous de {{against}} et met environ {{count}} de jours à remonter.",
+    "belowDays_other": "Après {{activity}}, ta Recovery du lendemain matin est en moyenne {{pts}} % en dessous de {{against}} et met environ {{count}} jours à remonter."
+  },
+  "costBaseline": "Mesuré par rapport à {{against}} ({{value}}%)",
+  "detectedKind": {
+    "walk": "Marche",
+    "run": "Course",
+    "cardio": "Autre cardio"
+  },
+  "cost": {
+    "spoken": "{{name}} : {{value}} de Recovery le lendemain matin. {{caption}}",
+    "spokenNone": "{{name}} : {{caption}}",
+    "caveat": "Moyennes sur ton historique, pas une preuve de cause.",
+    "afterThis": "Recovery après celle-ci",
+    "bounceBack": "Retour habituel",
+    "restDay": "Recovery les jours de repos",
+    "average": "Recovery moyenne",
+    "spokenValue": "{{value}} de Recovery le lendemain matin",
+    "nextMorning": "Recovery du lendemain matin"
+  },
+  "detected": {
+    "spoken": "Activité détectée, probablement {{label}}, fréquence cardiaque moyenne {{hr}} bpm, de {{start}} à {{end}}. Pas une séance enregistrée.",
+    "title": "Détectée",
+    "line": "{{label}} · {{hr}} bpm moy.",
+    "lineSteps": "{{label}} · {{hr}} bpm moy. · {{steps}} pas",
+    "note": "Activité détectée : 12 minutes ou plus de fréquence cardiaque élevée sans séance enregistrée, nommée d’après tes pas. Elle est affichée à titre indicatif et n’ajoute rien à tes scores."
+  },
+  "menu": {
+    "more": "Plus sur cette activité",
+    "strainForDay": "Strain de ce jour",
+    "hrSettings": "Réglages de fréquence cardiaque"
+  },
+  "glance": {
+    "ask": "Demande au Coach à propos de cette séance",
+    "analyzing": "Analyse…",
+    "spokenText": "Coach : {{text}} Demande au Coach à propos de cette séance.",
+    "spokenAnalyzing": "Le Coach analyse cette séance. Demande-lui."
+  },
+  "stat": {
+    "zones13": "Zones de fréquence cardiaque 1-3",
+    "zones45": "Zones de fréquence cardiaque 4-5",
+    "strength": "Temps de renforcement",
+    "steps": "Pas",
+    "distance": "Distance",
+    "pace": "Allure",
+    "duration": "Durée",
+    "avgHr": "FC moy.",
+    "maxHr": "FC max.",
+    "calories": "Calories"
+  },
+  "coach": {
+    "rest": "Ton corps a besoin de repos aujourd’hui. Garde un Strain entre {{low}} et {{high}}.",
+    "below_one": "Ta cible du jour est {{range}}. Tu es à {{strain}}, donc environ {{count}} minute d’activité modérée te mettrait dans la plage.",
+    "below_many": "Ta cible du jour est {{range}}. Tu es à {{strain}}, donc environ {{count}} de minutes d’activité modérée te mettrait dans la plage.",
+    "below_other": "Ta cible du jour est {{range}}. Tu es à {{strain}}, donc environ {{count}} minutes d’activité modérée te mettraient dans la plage.",
+    "inside": "Tu es dans la cible du jour de {{range}}. Plus de Strain à partir de là ajoute de la charge plus vite que du bénéfice.",
+    "past": "Tu as dépassé la cible du jour. Privilégie le sommeil cette nuit pour récupérer."
+  },
+  "zoneNote": "Zones en % de ta fréquence cardiaque max ({{maxHr}} bpm) : zone 1 à partir de 50 %, zone 5 à partir de 90 %.",
+  "hrrWord": {
+    "good": "Bonne",
+    "typical": "Typique",
+    "low": "Faible"
+  },
+  "zoneInsight": {
+    "hard_one": "Tu as passé {{count}} minute dans les zones 4 et 5, un effort dur qui développe vitesse et puissance.",
+    "hard_many": "Tu as passé {{count}} de minutes dans les zones 4 et 5, un effort dur qui développe vitesse et puissance.",
+    "hard_other": "Tu as passé {{count}} minutes dans les zones 4 et 5, un effort dur qui développe vitesse et puissance.",
+    "steady_one": "Tu as passé {{count}} minute dans la zone 3, un effort aérobie régulier qui construit ta base.",
+    "steady_many": "Tu as passé {{count}} de minutes dans la zone 3, un effort aérobie régulier qui construit ta base.",
+    "steady_other": "Tu as passé {{count}} minutes dans la zone 3, un effort aérobie régulier qui construit ta base.",
+    "easy_one": "Tu as passé {{count}} minute dans les zones 1 et 2, un mouvement doux qui aide à récupérer.",
+    "easy_many": "Tu as passé {{count}} de minutes dans les zones 1 et 2, un mouvement doux qui aide à récupérer.",
+    "easy_other": "Tu as passé {{count}} minutes dans les zones 1 et 2, un mouvement doux qui aide à récupérer."
+  },
+  "screen": {
+    "title": "Strain",
+    "prior30": "moy. sur 30 jours",
+    "todayVsPrior": "Aujourd’hui vs moy. sur 30 jours",
+    "exploreInsights": "Voir la tendance",
+    "heartRate": "Fréquence cardiaque",
+    "explore": "Explorer",
+    "timeInZones": "Temps par zone",
+    "activities": "Activités",
+    "noZonesToday": "Pas encore de zones de fréquence cardiaque aujourd’hui.",
+    "noZonesDay": "Pas de zones de fréquence cardiaque ce jour-là.",
+    "noActivities": "Aucune activité ce jour-là.",
+    "liveWorkout": "Démarrer une activité"
+  },
+  "target": {
+    "label": "Strain Target",
+    "range": "{{low}} - {{high}}",
+    "spoken": "Strain Target {{low}} à {{high}}",
+    "spokenReason": "Strain Target : {{reason}}"
+  },
+  "weekly": {
+    "strain": "Strain",
+    "zones13": "Zones FC 1-3",
+    "zones45": "Zones FC 4-5",
+    "steps": "Pas",
+    "calories": "Calories",
+    "strength": "Temps de renforcement"
+  },
+  "activities": {
+    "title": "Activités",
+    "sport": "Sport",
+    "all": "Tout",
+    "kindRun": "Courses",
+    "kindRide": "Sorties vélo",
+    "kindWalk": "Marches",
+    "kindStrength": "Renforcement",
+    "kindWorkout": "Séances",
+    "recoveryCost": "Coût en Recovery",
+    "empty": "Aucune séance le mois dernier.",
+    "showOlder": "Voir plus ancien",
+    "noOlder": "Aucune activité plus ancienne",
+    "lastDays_one": "Dernier {{count}} jour",
+    "lastDays_many": "Derniers {{count}} de jours",
+    "lastDays_other": "Derniers {{count}} jours",
+    "statActivity_one": "Activité",
+    "statActivity_many": "Activités",
+    "statActivity_other": "Activités",
+    "statTime": "Durée",
+    "statAvgStrain": "Strain moy.",
+    "steps": "{{value}} pas",
+    "dayStrain": "Day Strain <b>{{value}}</b>",
+    "noneToday": "Pas encore d’activité aujourd’hui."
+  },
+  "activity": {
+    "title": "Activité",
+    "unavailable": "Cette activité n’est pas disponible.",
+    "question": "Parle-moi de ma séance {{name}} {{when}}.",
+    "subtitle": "{{day}} {{start}} à {{end}}",
+    "heartRate": "Fréquence cardiaque",
+    "timeInZones": "Temps par zone",
+    "viewHrSettings": "Voir les réglages de fréquence cardiaque",
+    "noZones": "Pas de zones de fréquence cardiaque pour cette activité.",
+    "keyStats": "Statistiques clés",
+    "vsAverage": "vs moy. sur 30 jours",
+    "hrRecovery": "Récupération de la fréquence cardiaque",
+    "recoveryCost": "Coût en Recovery",
+    "heroStrain": "Strain de l’activité",
+    "heroSteps": "Pas de l’activité",
+    "heroDuration": "Durée",
+    "spokenAverage": "Moyenne sur 30 jours pour ce type d’activité {{value}}",
+    "noHrBand": "Bracelet non porté, donc pas de fréquence cardiaque, de zones ni de Strain pour cette activité.",
+    "noHrData": "Trop peu de données de fréquence cardiaque pour afficher fréquence cardiaque, zones ou Strain pour cette activité.",
+    "hrrNote": "Baisse durant les 60 premières secondes après l’arrêt. Plus de 20 est typique chez un adulte en forme.",
+    "avgChip": "moy. {{value}}"
+  },
+  "zoneNoteOwn": "Tes propres zones, définies dans Réglages › Profil."
+}

@@ -1,0 +1,35 @@
+[Unit]
+# Template, ready to copy to ~/.config/systemd/user/ as pulse-receiver.service.
+# It assumes this repo sits at %h/pulse-agent; edit the three paths if it sits somewhere else: where receiver.py
+# lives, where the day files go (--out, and ReadWritePaths), and where the token is.
+#
+# It listens on 127.0.0.1, like the receiver's own default: that is reachable from this computer only, not from the
+# phone. To take uploads from the phone, add --host to ExecStart — 0.0.0.0 for the local network, or this computer's
+# Tailscale address (tailscale ip -4, 100.x.y.z) for a private one — and open that port in the firewall. A private
+# network is the safer of the two, because the token is the only gate. If your agent reads the files as another user
+# or from a container, add --group-readable: the files are then 0640 in a 0750 directory instead of 0600 in 0700.
+Description=Pulse receiver — takes the phone's daily health export and files it one JSON per day
+Documentation=file://%h/pulse-agent/receiver/receiver.py
+After=network-online.target
+Wants=network-online.target
+# A bind that fails (a private-network address that is not up yet) is retried, not given up on.
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=%h/pulse-agent/receiver
+# --out: the folder your agent reads. --token-file: a file holding the key, one line, chmod 600.
+# Add --host 0.0.0.0 (or --host 100.x.y.z) here when the phone has to reach it; 127.0.0.1 is not enough.
+ExecStart=/usr/bin/python3 -u receiver.py --out %h/pulse-data --token-file %h/pulse-agent/receiver/.token
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+# The one directory the unit may write: keep it in step with --out.
+ReadWritePaths=%h/pulse-data
+MemoryMax=128M
+
+[Install]
+WantedBy=default.target

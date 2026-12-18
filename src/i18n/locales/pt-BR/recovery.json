@@ -1,0 +1,58 @@
+{
+  "title": "Recovery",
+  "loadError": "Não foi possível carregar esta tela.",
+  "legendPeriod": "média de 30 dias",
+  "legendSkeleton": "Hoje vs. média de 30 dias",
+  "exploreInsights": "Ver tendência",
+  "weeklyTitle": {
+    "recovery": "Recovery",
+    "hrv": "Variabilidade da frequência cardíaca",
+    "rhr": "Frequência cardíaca em repouso",
+    "resp": "Frequência respiratória",
+    "sleep": "Sleep Performance"
+  },
+  "behaviors": {
+    "title": "Insights de comportamento",
+    "spokenUp": "{{label}}, associado a uma Recovery mais alta",
+    "spokenDown": "{{label}}, associado a uma Recovery mais baixa",
+    "spokenNeutral": "{{label}}, sem efeito claro"
+  },
+  "subject": {
+    "hrv": "HRV",
+    "rhr": "Frequência cardíaca em repouso",
+    "resp": "Frequência respiratória",
+    "sleep": "Sono",
+    "skin": "Temperatura da pele"
+  },
+  "driver": {
+    "strongSleep": "Noite de sono forte",
+    "weakSleep": "Sono abaixo do ideal",
+    "typicalSleep": "Noite de sono típica",
+    "skinWarmer": "Temperatura da pele mais quente que o normal",
+    "skinCooler": "Temperatura da pele mais fria que o normal",
+    "hrvBelow": "HRV abaixo da referência",
+    "atBaseline": "{{subject}} na referência",
+    "slightlyAbove": "{{subject}} um pouco acima da referência",
+    "slightlyBelow": "{{subject}} um pouco abaixo da referência",
+    "above": "{{subject}} acima da referência",
+    "below": "{{subject}} abaixo da referência"
+  },
+  "phrase": {
+    "hrvGood": "seu HRV está acima da sua referência",
+    "hrvBad": "seu HRV está abaixo da sua referência",
+    "rhrGood": "sua frequência cardíaca em repouso está mais baixa que o normal",
+    "rhrBad": "sua frequência cardíaca em repouso está mais alta que o normal",
+    "respGood": "sua frequência respiratória está estável",
+    "respBad": "sua frequência respiratória subiu",
+    "sleepGood": "você dormiu bem",
+    "sleepBad": "seu sono ficou abaixo do ideal",
+    "skinGood": "sua temperatura da pele está normal",
+    "skinBad": "sua temperatura da pele saiu do normal"
+  },
+  "insight": {
+    "lifted": "{{phrase}}, o que elevou a Recovery de hoje.",
+    "heldBack": "{{phrase}}, o que segurou a Recovery de hoje.",
+    "mixed": "{{good}}, mas {{bad}}. Juntos, eles moldaram a Recovery de hoje.",
+    "steady": "Seus sinais estão próximos da sua faixa habitual, então a Recovery está perto do nível habitual."
+  }
+}

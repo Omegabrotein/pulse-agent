@@ -1,0 +1,475 @@
+{
+  "driver": {
+    "sizePts": "{{value}} points",
+    "sizePercent": "{{value}} percent",
+    "sizeSd": "{{value}} standard deviations",
+    "noClearEffect": "{{name}}: no clear effect",
+    "raisedRecovery": "{{name}} raised Recovery by {{size}}",
+    "loweredRecovery": "{{name}} lowered Recovery by {{size}}",
+    "fromDays": ", from {{yes}} days with and {{no}} without",
+    "noEffectNext": "{{name}} had no clear effect on next-day {{outcome}}{{ci}}{{from}}",
+    "raisedNext": "{{name}} raised next-day {{outcome}} by {{size}}{{ci}}{{from}}",
+    "loweredNext": "{{name}} lowered next-day {{outcome}} by {{size}}{{ci}}{{from}}",
+    "lowered": "Lowered",
+    "points": "Points",
+    "raised": "Raised",
+    "hurts": "Hurts",
+    "helps": "Helps",
+    "evidence": "{{yes}} days with, {{no}} without.",
+    "emptyRecovery": "No drivers yet: Recovery needs a second night first.",
+    "emptyImpact": "Behaviour insights need 5 days with and 5 without.",
+    "impact": "Impact",
+    "clearEffect": "Clear effect",
+    "unclear": "Unclear",
+    "evidenceVerdict": "{{yes}} days with, {{no}} without · {{verdict}}"
+  },
+  "contributor": {
+    "notMeasured": "Not measured: left out of today’s score",
+    "reasonSentence": "{{label}}: {{reason}}",
+    "recoverySentence": "{{label}} {{value}}, {{position}} your normal range of {{low}} to {{high}}{{points}}",
+    "above": "above",
+    "below": "below",
+    "within": "within",
+    "noChange": ", no change",
+    "added_one": ", added {{count}} point",
+    "added_other": ", added {{count}} points",
+    "tookOff_one": ", took off {{count}} point",
+    "tookOff_other": ", took off {{count}} points",
+    "pts": " pts",
+    "baseline": "Usual {{low}} - {{high}}{{unit}}",
+    "healthspanSentence": "{{label}}: 6-month average {{value}}{{recent}}{{years}}",
+    "recentAverage": ", 30-day average {{value}}",
+    "noChangeYears": ", no change in years",
+    "yearsYounger": ", {{years}} years younger",
+    "yearsOlder": ", {{years}} years older",
+    "avg6m": "6 Month avg.",
+    "avg30d": "30 Day avg.",
+    "years": "years"
+  },
+  "dial": {
+    "recovery": "Recovery",
+    "strain": "Strain",
+    "sleepPerformance": "Sleep Performance",
+    "sleep": "Sleep",
+    "stress": "Stress",
+    "statusPoor": "Poor",
+    "statusSufficient": "Sufficient",
+    "statusOptimal": "Optimal",
+    "openDetails": "{{aria}}. Open {{label}} details"
+  },
+  "sleepStages": {
+    "hoursOfSleep": "Hours of sleep",
+    "restorative": "Restorative sleep",
+    "awake": "Awake",
+    "light": "Light",
+    "deep": "Deep",
+    "rem": "REM",
+    "breakdown": "Breakdown",
+    "timeline": "Timeline",
+    "stagesView": "Stages view",
+    "typicalRange": "Typical range",
+    "stages": "Stages",
+    "duration": "Duration",
+    "highlightStage": "Highlight a sleep stage",
+    "rowAria": "{{stage}}, {{pct}} percent, {{duration}}. Typical {{low}} to {{high}} percent",
+    "empty": "No stage data for this sleep. Fitbit only stages sleeps longer than about 3 hours."
+  },
+  "dayStrip": {
+    "chooseDay": "Choose a day",
+    "noRecovery": "{{date}}, no Recovery",
+    "recovery": "{{date}}, Recovery {{pct}} percent, {{band}}",
+    "checkedIn": "{{date}}, checked in",
+    "notCheckedIn": "{{date}}, not checked in"
+  },
+  "tickScale": {
+    "noData": "{{label}}: no data",
+    "value": "{{label}} {{value}}",
+    "valueDescribed": "{{label}} {{value}}: {{describe}}"
+  },
+  "timeline": {
+    "nap": "Nap",
+    "sleep": "Sleep",
+    "sleepAria": "{{name}}, {{duration}}, {{start}} to {{end}}",
+    "distanceNoStrain": "{{distance}} · No strain",
+    "noStrainReason": "No strain: not enough heart-rate data",
+    "spokenDistance": ", {{distance}}",
+    "spokenDistancePace": ", {{distance}} at {{pace}}",
+    "activityAria": "{{name}}{{distance}}, strain {{strain}}, {{start}} to {{end}}",
+    "activityAriaNoStrain": "{{name}}{{distance}}, no strain, {{start}} to {{end}}"
+  },
+  "keyStat": {
+    "vsAvg": "{{diff}} vs avg",
+    "yourRange": "Your range",
+    "avg30": "30-day avg"
+  },
+  "live": {
+    "reconnectingAria": "Reconnecting to the band",
+    "liveFrom": "Live from {{name}}",
+    "liveFromBand": "Live from the band",
+    "reconnecting": "Reconnecting…",
+    "pill": "Live · {{name}}",
+    "band": "Band",
+    "traceAria": "Live heart rate over the last 2 minutes",
+    "traceCaption": "Last 2 min",
+    "connecting": "Connecting…",
+    "searching": "Searching…",
+    "goLive": "Go live",
+    "buttonAria": "{{label}}: live heart rate over Bluetooth",
+    "stopAria": "Stop live heart rate",
+    "stop": "Stop live"
+  },
+  "sample": {
+    "title": "Sample data",
+    "body": "These numbers are generated for exploring the app. They are not your health data.",
+    "connect": "Connect your data"
+  },
+  "update": {
+    "failed": "Couldn’t download the update. Try again, or get it from GitHub.",
+    "available": "Update available",
+    "body": "Pulse {{version}} is out. Updating keeps your data.",
+    "downloading": "Downloading… {{percent}}%",
+    "toVersion": "Update to Pulse {{version}}",
+    "update": "Update",
+    "whatsNew": "What’s new",
+    "later": "Later"
+  },
+  "sync": {
+    "failed": "Sync failed",
+    "syncing": "Syncing…",
+    "lastSync": "Last sync {{ago}}",
+    "behind": "Sync is behind",
+    "syncedAgo": "Synced {{ago}}",
+    "synced": "Synced",
+    "battery": "Fitbit Air battery {{percent}}%",
+    "batteryCharging": "Fitbit Air battery {{percent}}%, charging"
+  },
+  "calendar": {
+    "close": "Close calendar",
+    "backToToday": "Back to today",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "recoveryValue": "Recovery {{value}}%",
+    "strainValue": "Strain {{value}}",
+    "sleepValue": "Sleep {{value}}%",
+    "dayAriaToday": "Today, {{date}}{{value}}",
+    "dayAria": "{{date}}{{value}}",
+    "dayValue": ", {{value}}",
+    "legendStrain": "Day Strain {{value}}+",
+    "legendSleep": "Sleep {{value}}%+"
+  },
+  "dateSwitcher": {
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "previousDay": "Previous day",
+    "nextDay": "Next day",
+    "openCalendar": "{{label}}. Open calendar"
+  },
+  "info": {
+    "about": "About {{label}}"
+  },
+  "menu": {
+    "close": "Close menu"
+  },
+  "linkList": {
+    "external": "Opens outside the app"
+  },
+  "checkIn": {
+    "forDay": "Check in for {{day}}"
+  },
+  "tabs": {
+    "home": "Home",
+    "health": "Health",
+    "journal": "Journal",
+    "more": "More",
+    "primary": "Primary"
+  },
+  "rings": {
+    "noScore": "{{label}}: no score. Open {{label}}",
+    "recovery": "Recovery {{value}} percent, {{band}}. Open Recovery",
+    "sleep": "Sleep Performance {{value}} percent. Open Sleep",
+    "strain": "Strain {{value}} percent. Open Strain",
+    "sleepLabel": "Sleep",
+    "recoveryLabel": "Recovery",
+    "strainLabel": "Strain"
+  },
+  "home": {
+    "settings": "Settings",
+    "streak_one": "{{count}}-day streak",
+    "streak_other": "{{count}}-day streak"
+  },
+  "loadingTitle": "Loading {{title}}…",
+  "trend": {
+    "ariaW": "1 week",
+    "ariaM": "1 month",
+    "ariaSixM": "6 months",
+    "ariaOneY": "1 year",
+    "priorW": "vs. prior week",
+    "priorM": "vs. prior month",
+    "priorSixM": "vs. prior 6 months",
+    "priorOneY": "vs. prior year",
+    "wordW": "week",
+    "wordM": "month",
+    "wordSixM": "6 months",
+    "wordOneY": "year",
+    "labelW": "W",
+    "labelM": "M",
+    "labelSixM": "6M",
+    "labelOneY": "1Y",
+    "avg": "Avg",
+    "average": "Average",
+    "summary": "{{label}} over the last {{range}}: average {{average}}, range {{low}} to {{high}}{{missing}}.{{split}}",
+    "missingDays_one": ", {{count}} day missing",
+    "missingDays_other": ", {{count}} days missing",
+    "split": " Average split: {{parts}}.",
+    "noData": "No {{label}} data in the last {{range}}.",
+    "soFar": "So far",
+    "vsPrior": "{{delta}} {{prior}}",
+    "range": "Range",
+    "empty": "No data in this range yet.",
+    "noBreakdown": "No breakdown for this day"
+  },
+  "stress": {
+    "emptyFull": "No stress scored yet today. Stress is measured outside workouts, every 6 minutes.",
+    "emptySpark": "No stress scored yet"
+  },
+  "hrChart": {
+    "daySummary": "Heart rate from {{start}} to {{end}}: low {{low}}, high {{high}} beats per minute.",
+    "emptyDay": "No heart-rate data for this day.",
+    "nightSummary": "Heart rate during sleep from {{start}} to {{end}}: low {{low}}, average {{average}}, high {{high}} beats per minute.",
+    "emptyNight": "No heart-rate data for this night.",
+    "low": "Low {{value}}"
+  },
+  "hypnogram": {
+    "awake": "Awake",
+    "rem": "REM",
+    "light": "Light",
+    "deep": "Deep",
+    "summary_one": "Sleep stages from {{start}} to {{end}}, {{count}} stretch: {{stages}}.",
+    "summary_other": "Sleep stages from {{start}} to {{end}}, {{count}} stretches: {{stages}}.",
+    "stageSummary": "{{stage}} {{duration}}, {{pct}} percent",
+    "tooltip": "{{stage}}, {{minutes}} min"
+  },
+  "energy": {
+    "summary": "Energy from {{start}}: started at {{from}} percent, now {{now}} percent.",
+    "empty": "Energy Bank starts once you wake up."
+  },
+  "zones": {
+    "underAll": "Heart rate stayed under the {{label}} zone ({{min}} bpm) the whole time.",
+    "spokenUnder": "under {{max}} bpm",
+    "spokenAbove": "{{min}} and above bpm",
+    "spokenBetween": "{{min}} to {{max}} bpm",
+    "zoneAria": "{{label}} zone, {{range}}, {{duration}}, {{share}}",
+    "shareUnder1": "under 1 percent",
+    "sharePct": "{{value}} percent",
+    "segmentAria": "{{label}}: {{value}}",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "emptyRows": "No heart-rate zones yet today.",
+    "emptyStacked": "No days with Recovery in this period.",
+    "zone": "Zone {{n}}",
+    "noteTitle": "Heart-rate zones"
+  },
+  "strainRecovery": {
+    "range": "from {{low}} to {{high}} percent",
+    "notRecorded": "not recorded",
+    "summary_one": "Strain and Recovery over the last {{count}} day: Strain {{strain}}, Recovery {{recovery}}.",
+    "summary_other": "Strain and Recovery over the last {{count}} days: Strain {{strain}}, Recovery {{recovery}}."
+  },
+  "infoCards": {
+    "recoveryTitle": "How Recovery works",
+    "recoveryIntro": "Recovery shows how ready your body is to take on strain, from 1 to 100%. Pulse scores it each morning from last night’s heart rate variability (40%), resting heart rate (30%) and Sleep Performance (30%), the first two against your last 60 days. Breathing faster than usual, or running warm, lowers it.",
+    "recoveryGreen": "Green, 67-100%: your body is primed for strain.",
+    "recoveryYellow": "Yellow, 34-66%: you are maintaining; moderate strain fits.",
+    "recoveryRed": "Red, 1-33%: your body needs rest.",
+    "recoveryNote": "Recovery shows from your second night and stays provisional until your data spans 60 days. A night without HRV, heart rate or processed sleep gets no score rather than a guess.",
+    "strainTitle": "How Strain works",
+    "strainIntro": "Strain is the load of your day as a percent: 0 to 100 on most days, above 100 on a very big day. It builds from the time you spend in higher heart-rate zones and the steps you take while awake, and each point is harder to earn than the last.",
+    "strainLight": "Light: up to 40%",
+    "strainModerate": "Moderate: 41 - 60%",
+    "strainStrenuous": "Strenuous: 61 - 79%",
+    "strainAllOut": "All Out: 80% and above",
+    "strainNote": "Your Strain Target is a range for today, set from your Recovery and your recent training load. Today’s Strain is a running total until midnight.",
+    "strainTargetTitle": "Strain Target",
+    "strainTargetBody": "Your Strain Target is a range for today, set from your Recovery and your Strain over the last 14 days. Inside it, training builds fitness without digging a recovery hole.",
+    "sleepTitle": "How Sleep works",
+    "sleepIntro": "Sleep Performance scores last night against your need from six parts: time asleep, deep and REM sleep, how far your heart rate dipped, efficiency and how rarely you woke. Your need is a 7.5-hour goal, plus up to 1.7 hours for the day’s Strain, plus half your sleep debt (at most an hour).",
+    "sleepDebt": "Sleep debt comes from the last 7 days’ sleep, naps included, against 7.5 hours each, recent nights counting most. Sleep consistency is how closely the times you are asleep agree across those days.",
+    "tonightTitle": "Tonight’s sleep",
+    "tonightBody": "Bedtimes are worked back from your typical wake time and how efficiently you sleep. Peak gets you 100% of tonight’s need, Perform 85%, Get by 70%.",
+    "energyTitle": "Energy Bank",
+    "energyIntro": "Energy Bank estimates how much energy you have in reserve, from 1 to 100. Sleep charges it, calm awake time charges it a little, and stress, including the stress of a workout, drains it. The level carries over from one day to the next, and shows from your eighth day. It is an estimate, not a measurement.",
+    "energyHigh": "67-100: plenty in reserve.",
+    "energyMid": "34-66: pace yourself.",
+    "energyLow": "1-33: running low.",
+    "strainRecoveryTitle": "Strain & recovery",
+    "strainRecovery1": "Your last 7 days side by side: Day Strain in blue on the left scale, from 0 to 100%, and Recovery on the right scale, from 0 to 100%.",
+    "strainRecovery2": "High strain on one day often shows up as lower Recovery the next morning. Days without a score are left as gaps."
+  },
+  "legend": {
+    "todayVs": "<b>Today</b> vs. {{period}}"
+  },
+  "activityName": {
+    "run": "Running",
+    "ride": "Cycling",
+    "walk": "Walking",
+    "strength": "Strength training",
+    "workout": "Workout"
+  },
+  "spanLabel": {
+    "run": "Run",
+    "ride": "Ride",
+    "walk": "Walk",
+    "strength": "Strength",
+    "workout": "Workout",
+    "sleep": "Sleep",
+    "nap": "Nap"
+  },
+  "drain": {
+    "stress": "Stress",
+    "activity": "Activity",
+    "workout": "Workout"
+  },
+  "breath": {
+    "phaseInhale": "Breathe in",
+    "phaseHold": "Hold",
+    "phaseExhale": "Breathe out",
+    "topUp": "Top up",
+    "exhaleSlowly": "Breathe out slowly",
+    "resonanceTitle": "Resonance",
+    "resonanceSubtitle": "5.5 breaths a minute · even in and out",
+    "resonanceEdu": "Slow, even breathing at about 5.5 breaths a minute, close to most people’s resonance pace: the heart speeds up as you breathe in and slows as you breathe out, and at this pace that swing is at its largest. A steady way to settle.",
+    "boxTitle": "Box 4-4-4-4",
+    "boxSubtitle": "Square breath · steady focus",
+    "boxEdu": "Box (square) breathing: inhale, hold, exhale, hold, each for 4 seconds. A structured rhythm often used for focus and settling under stress. Sit comfortably and keep the counts even.",
+    "p478Title": "4-7-8",
+    "p478Subtitle": "Inhale 4 · hold 7 · exhale 8",
+    "p478Edu": "Classic 4-7-8: a quiet nasal inhale for 4, hold for 7, a long mouth exhale for 8. Often used to wind down. Start with a few cycles; stop if you feel light-headed.",
+    "p478Caution": "If you feel dizzy or uncomfortable, stop and breathe normally.",
+    "sighTitle": "Physiological sigh",
+    "sighSubtitle": "Two inhales · one long exhale",
+    "sighEdu": "Breathe in through the nose, take a second short sip of air to fill the lungs, then let it all go slowly through the mouth. Five minutes of this cyclic sighing a day lowered stress and resting breathing rate in a Stanford study (Balban et al., 2023)."
+  },
+  "guidance": {
+    "easeTitle": "Ease off",
+    "reachedBody": "You’ve reached today’s target of {{range}}. More strain from here adds load faster than benefit: cool down and stop.",
+    "waitingTitle": "Waiting for heart rate",
+    "waitingBody": "No beats from the band for a few seconds. Keep it snug on your wrist.",
+    "warmingTitle": "Warming up",
+    "warmingBody": "Coaching starts after the first minute. Today’s band is {{floor}}–{{ceiling}} bpm.",
+    "inRangeEaseTitle": "In range: ease off",
+    "inRangeEaseBody": "You’re inside today’s target of {{range}}. Bring your heart rate under {{ceiling}} bpm to finish steady.",
+    "inRangeTitle": "In your target range",
+    "inRangeBody": "Day Strain {{strain}} is inside today’s {{range}}. You can stop here, or keep it easy.",
+    "pushTitle": "Push",
+    "pushBody": "Pick up the pace: get above {{floor}} bpm.",
+    "pushBodyGap": "Pick up the pace: get above {{floor}} bpm. You’re {{gap}} below today’s target.",
+    "aboveBody": "You’re above today’s band ({{ceiling}} bpm). Your Recovery favours a steadier effort.",
+    "aboveBodyEta": "You’re above today’s band ({{ceiling}} bpm). Your Recovery favours a steadier effort. {{eta}}",
+    "onTrackTitle": "On track",
+    "holdBody": "Hold this effort: {{floor}}–{{ceiling}} bpm.",
+    "holdBodyEta": "Hold this effort: {{floor}}–{{ceiling}} bpm. {{eta}}",
+    "eta_one": "about a minute at this effort reaches {{pct}}.",
+    "eta_other": "about {{count}} minutes at this effort reaches {{pct}}."
+  },
+  "verdict": {
+    "periodThis": {
+      "w": "this week",
+      "m": "this month",
+      "6m": "over this period"
+    },
+    "periodWeeks": {
+      "w": "this week",
+      "m": "over these four weeks",
+      "6m": "over this period"
+    },
+    "priorAvg": {
+      "w": "previous 7-day",
+      "m": "previous 30-day",
+      "6m": "previous 6-month"
+    },
+    "priorWeekly": {
+      "w": "previous 7-day total",
+      "m": "previous four-week average",
+      "6m": "previous 6-month average"
+    },
+    "cmp": {
+      "same": "consistent with",
+      "above": "above",
+      "below": "below"
+    },
+    "where": {
+      "below": "below",
+      "above": "above",
+      "within": "within"
+    },
+    "noData": "No {{label}} data {{period}}.",
+    "typical": "Your average {{label}} during this 7-day period was {{where}} your usual range ({{lo}} - {{hi}}).",
+    "weeklyWeek": "During this 7-day period, your total {{label}} ({{value}}) was {{cmp}} your previous 7-day total of {{prior}}.",
+    "weeklyWeekNoPrior": "During this 7-day period, your total {{label}} was {{value}}.",
+    "weekly": "Your average weekly {{label}} {{period}} ({{value}}) was {{cmp}} your {{priorName}} of {{prior}}.",
+    "weeklyNoPrior": "Your average weekly {{label}} {{period}} was {{value}}.",
+    "avg": "Your average {{label}} {{period}} ({{value}}) was {{cmp}} your {{priorName}} average of {{prior}}.",
+    "avgNoPrior": "Your average {{label}} {{period}} was {{value}}."
+  },
+  "logForm": {
+    "title": {
+      "water": "Log water",
+      "food": "Log food",
+      "weight": "Log weight",
+      "spo2": "Log blood oxygen",
+      "mood": "Log mood",
+      "symptoms": "Log symptoms",
+      "period": "Log period",
+      "ovulation": "Log ovulation test"
+    },
+    "saving": "Saving…",
+    "saveFailed": "Couldn’t save. Try again.",
+    "saved": "{{kind}} saved",
+    "time": "Time",
+    "when": "When",
+    "add": "Add",
+    "otherAmount": "Other amount",
+    "amount": "Amount",
+    "amountExample": "e.g. {{value}}",
+    "meal": "Meal",
+    "whatYouAte": "What you ate",
+    "name": "Name",
+    "optionalHint": "(optional)",
+    "nameExample": "e.g. Dal and rice",
+    "calories": "Calories",
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "measurement": "Measurement",
+    "weight": "Weight",
+    "bodyFat": "Body fat",
+    "optionalPlaceholder": "Optional",
+    "reading": "Reading",
+    "bloodOxygen": "Blood oxygen",
+    "bloodOxygenExample": "e.g. 95",
+    "bloodOxygenNote": "The morning reading from the Fitbit app.",
+    "overall": "Overall",
+    "feelings": "Feelings",
+    "symptoms": "Symptoms",
+    "days": "Days",
+    "firstDay": "First day",
+    "lastDay": "Last day",
+    "periodNote": "Still going? Use today as the last day, and log it again once it ends.",
+    "flow": "Flow",
+    "result": "Result"
+  },
+  "app": {
+    "profileSave": "Save profile",
+    "profileDescription": "Changing it recomputes every day’s scores.",
+    "profileSaved": "Profile saved. Scores are being recomputed.",
+    "bootDatabase": "Couldn’t open the database: {{error}}",
+    "profileTitle": "Profile"
+  },
+  "trainingLoad": "Training load",
+  "share": {
+    "open": "Share {{title}}",
+    "send": "Share",
+    "close": "Close",
+    "failed": "Couldn’t create the image"
+  }
+}

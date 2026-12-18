@@ -1,0 +1,185 @@
+{
+  "title": "Inicio",
+  "sync": {
+    "progress": "Sincronizando · {{percent}}%",
+    "syncing": "Sincronizando…"
+  },
+  "noBand": {
+    "title": "Aún no hay datos de la pulsera",
+    "short": "Aún no hay datos de la pulsera",
+    "scored": "Sleep, Recovery y Strain se puntúan con la frecuencia cardíaca de tu Fitbit, que tu teléfono no puede medir.",
+    "phoneShows": "Hasta que tu Fitbit se sincronice, Inicio muestra lo que cuenta tu teléfono: pasos, distancia, calorías y minutos activos."
+  },
+  "vital": {
+    "resp": "Frecuencia respiratoria",
+    "spo2": "Oxígeno en sangre",
+    "restingHr": "Frecuencia cardíaca en reposo",
+    "hrv": "Variabilidad de la frecuencia cardíaca",
+    "skinTempDev": "Temperatura de la piel",
+    "bp": "Presión arterial"
+  },
+  "section": {
+    "myDay": "Mi día",
+    "myDashboard": "Mi panel",
+    "myJournal": "Mi diario",
+    "tonight": "Sueño de esta noche",
+    "energyBank": "Energy Bank",
+    "strainRecovery": "Strain y Recovery",
+    "weekReview": "Tu semana en resumen",
+    "fromPhone": "Desde tu teléfono"
+  },
+  "activities": {
+    "today": "Actividades de hoy",
+    "other": "Actividades",
+    "all": "Todas las actividades",
+    "emptyToday": "Aún no hay actividades hoy.",
+    "emptyDay": "No hay actividades en este día."
+  },
+  "add": {
+    "today": "Añadir a hoy",
+    "day": "Añadir al {{day}}",
+    "completeJournal": "Completa tu diario"
+  },
+  "tonight": {
+    "openPlanner": "Abrir Sleep Planner",
+    "recommendedBedtime": "Hora de\nacostarse",
+    "typicalWake": "Despertar\nhabitual",
+    "sleepGoal": "Meta de sueño",
+    "goalShare": "{{label}}, {{percent}} por ciento de la necesidad",
+    "need": "Necesidad esta noche: <t>{{time}}</t>"
+  },
+  "journal": {
+    "open": "Abrir Diario",
+    "checkedIn": "{{day}}: registrado",
+    "noCheckIn": "{{day}}: sin registro",
+    "insights": "Datos de hábitos"
+  },
+  "monitor": {
+    "title": "Health Monitor",
+    "noReadings": "Sin lecturas",
+    "withinRange": "Dentro del rango",
+    "outOfRange": "Fuera de rango",
+    "ofMetrics": "{{n}} de {{total}} métricas",
+    "view": "Ver Health Monitor"
+  },
+  "alert": {
+    "illnessTitle": "Posible señal de enfermedad",
+    "flaggedTitle_one": "{{count}} signo vital fuera de tu rango normal",
+    "flaggedTitle_many": "{{count}} de signos vitales fuera de tu rango normal",
+    "flaggedTitle_other": "{{count}} signos vitales fuera de tu rango normal",
+    "illnessBody": "Varios signos vitales se alejaron juntos de tu rango normal. Considera un día más tranquilo.",
+    "flaggedBody_one": "{{names}} está fuera de tu rango habitual. Puede ser una señal temprana de enfermedad o de mucho esfuerzo.",
+    "flaggedBody_many": "{{names}} están fuera de tu rango habitual. Puede ser una señal temprana de enfermedad o de mucho esfuerzo.",
+    "flaggedBody_other": "{{names}} están fuera de tu rango habitual. Puede ser una señal temprana de enfermedad o de mucho esfuerzo.",
+    "someVitals": "Algunos signos vitales",
+    "namesAnd": "{{rest}} y {{last}}"
+  },
+  "stress": {
+    "title": "Stress Monitor",
+    "notWorn": "Sin usar",
+    "noneScored": "Aún no hay estrés puntuado",
+    "dayAverage": "Promedio del día",
+    "lastUpdated": "Última actualización <t>{{time}}</t>"
+  },
+  "energy": {
+    "label": "Energía",
+    "wokeAt": "Despertaste a las <t>{{time}}</t> con <t>{{level}}%</t>",
+    "charged": "Carga",
+    "drained": "Descarga"
+  },
+  "heartRate": {
+    "title": "Frecuencia cardíaca",
+    "lastMinutes": "Últimos {{minutes}} min",
+    "live": "Frecuencia cardíaca en vivo {{bpm}} latidos por minuto",
+    "reconnecting": "Reconectando. Última lectura en vivo {{bpm}} latidos por minuto",
+    "latest": "Frecuencia cardíaca {{bpm}} latidos por minuto",
+    "unknown": "desconocida"
+  },
+  "insights": {
+    "label": "Datos",
+    "position": "{{n}} de {{total}}",
+    "dismiss": "Descartar este dato (quedan {{left}})",
+    "keepLight": "Mantén el Strain ligero",
+    "roomForMore": "Hay espacio para más Strain",
+    "optimal": "Llegando al Strain óptimo",
+    "pastTarget": "Pasaste tu objetivo",
+    "recoveryGreen": "Listo para el Strain",
+    "recoveryYellow": "Un día tranquilo",
+    "recoveryRed": "Hora de recuperarte",
+    "lastNight": "Sueño de anoche"
+  },
+  "outlook": {
+    "titleReview": "Tu día en resumen",
+    "titleOutlook": "Tu panorama del día",
+    "band": {
+      "green": "listo para el Strain",
+      "yellow": "un día tranquilo",
+      "red": "hora de recuperarte"
+    },
+    "recovery": "Tu Recovery es {{value}}%, {{band}}.",
+    "strainTarget": "El Strain Target de hoy es {{target}}.",
+    "slept": "Dormiste {{asleep}} de los {{need}} que necesitabas.",
+    "strainIs": "El Day Strain es {{value}}.",
+    "strainIsTarget": "El Day Strain es {{value}} frente a un objetivo de {{target}}.",
+    "strainIsActs_one": "El Day Strain es {{value}}, con {{count}} actividad.",
+    "strainIsActs_many": "El Day Strain es {{value}}, con {{count}} de actividades.",
+    "strainIsActs_other": "El Day Strain es {{value}}, con {{count}} actividades.",
+    "strainIsTargetActs_one": "El Day Strain es {{value}} frente a un objetivo de {{target}}, con {{count}} actividad.",
+    "strainIsTargetActs_many": "El Day Strain es {{value}} frente a un objetivo de {{target}}, con {{count}} de actividades.",
+    "strainIsTargetActs_other": "El Day Strain es {{value}} frente a un objetivo de {{target}}, con {{count}} actividades.",
+    "strainWas": "El Day Strain fue {{value}}.",
+    "strainWasTarget": "El Day Strain fue {{value}} frente a un objetivo de {{target}}.",
+    "strainWasActs_one": "El Day Strain fue {{value}}, con {{count}} actividad.",
+    "strainWasActs_many": "El Day Strain fue {{value}}, con {{count}} de actividades.",
+    "strainWasActs_other": "El Day Strain fue {{value}}, con {{count}} actividades.",
+    "strainWasTargetActs_one": "El Day Strain fue {{value}} frente a un objetivo de {{target}}, con {{count}} actividad.",
+    "strainWasTargetActs_many": "El Day Strain fue {{value}} frente a un objetivo de {{target}}, con {{count}} de actividades.",
+    "strainWasTargetActs_other": "El Day Strain fue {{value}} frente a un objetivo de {{target}}, con {{count}} actividades.",
+    "recoveryIs": "El Recovery es {{value}}%.",
+    "recoveryWas": "El Recovery fue {{value}}%.",
+    "highStress": "Pasaste {{duration}} con estrés alto."
+  },
+  "edit": {
+    "customizeLabel": "Personalizar Mi panel",
+    "customize": "Personalizar",
+    "pageTitle": "Personalizar panel",
+    "saveFailed": "No se pudo guardar tu panel. Inténtalo de nuevo.",
+    "saving": "Guardando…",
+    "myDashboard": "Mi panel",
+    "addAtLeastOne": "Añade al menos una métrica para guardar.",
+    "addTo": "Añadir a Mi panel",
+    "searchPlaceholder": "Buscar métricas…",
+    "searchLabel": "Buscar métricas",
+    "add": "Añadir {{label}}",
+    "addNoData": "Añadir {{label}}, aún sin datos",
+    "noDataYet": "Aún sin datos",
+    "noMatch": "Ninguna métrica coincide con “{{query}}”.",
+    "allOnHome": "Todas las métricas están en Inicio.",
+    "remove": "Quitar {{label}}",
+    "reorder": "Reordenar {{label}}, posición {{position}} de {{total}}",
+    "reorderHint": "Arrastra, o desliza hacia arriba o abajo, para mover",
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "moved": "{{label}} se movió a la posición {{position}} de {{total}}",
+    "removed": "{{label}} quitada de Inicio",
+    "added": "{{label}} añadida en la posición {{position}}",
+    "savedToast": "Panel guardado"
+  },
+  "layout": {
+    "edit": "Editar Inicio",
+    "title": "Editar Inicio",
+    "onHome": "En Inicio",
+    "hidden": "Ocultas",
+    "reset": "Restablecer",
+    "resetDone": "Inicio vuelve al diseño predeterminado",
+    "hiddenNow": "{{label}} oculta",
+    "empty": "Nada bajo los anillos. Añade una tarjeta abajo.",
+    "saveFailed": "No se pudo guardar Inicio. Inténtalo de nuevo.",
+    "todayOnly": "Solo hoy",
+    "alert": "Alertas de salud",
+    "saved": "Inicio guardado"
+  },
+  "share": {
+    "title": "Puntuaciones del día"
+  }
+}
